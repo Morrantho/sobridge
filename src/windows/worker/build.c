@@ -1,0 +1,5 @@
+#include "../../shared/transport/transport.c"
+#include "host.c"
+#include "stream.c"
+#include "plugin.c"
+#include "worker.c"

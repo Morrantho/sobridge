@@ -1,0 +1,7 @@
+{
+	"clangd.arguments": [
+		"--compile-commands-dir=${workspaceFolder}",
+		"--query-driver=/usr/bin/x86_64-w64-mingw32-gcc,/usr/bin/cc",
+		"--log=verbose"
+	]
+}
